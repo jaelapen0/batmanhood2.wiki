@@ -75,17 +75,3 @@ Markdown
 | is_completed | boolean| not null, default: false|
 |created_at | datetime| not null|
 |updated_at | datetime |not null|
-Edit message
-Write a small message here explaining this change. (Optional)
-© 2020 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
