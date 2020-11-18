@@ -1,7 +1,3 @@
-
-    
-Edit mode: 
-Markdown
 # users
 | column name| data type | details |
 | -----------|-----------|---------|
